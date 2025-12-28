@@ -1,0 +1,20 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Data / models
+*.h5
+*.json
+data/
+
+# OS files
+.DS_Store
+gesture.h5

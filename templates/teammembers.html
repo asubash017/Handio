@@ -1,0 +1,39 @@
+<link
+  href="{{url_for('static',filename='css/teammembers.css')}}"
+  rel="stylesheet"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+/>
+<div class="team-members-div" id="our-team">
+  <h1 class="team-members-heading">Our Team</h1>
+  <div class="container">
+    <div class="row">
+      {% for teammember in teammembers%}
+      <div class="col-lg-4">
+        <div class="justify-content-md-center">
+          <div class="card cardBorderCorners darkCard">
+            <div class="card-body">
+              <img
+                class="proPic proDark card-img rounded-circle"
+                src="../static/images/team.png"
+                alt="Profile Pic"
+              />
+              <div class="about-team-member">
+                <h5 class="darkTitle card-title">{{teammember.name}}</h5>
+                <h6 class="darkSubTitle card-subtitle">
+                  {{teammember.department}}
+                </h6>
+              </div>
+              <p class="darkMail card-text">
+                <span class="darkMailText rounded">{{teammember.email}}</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      {%endfor%}
+    </div>
+  </div>
+</div>
